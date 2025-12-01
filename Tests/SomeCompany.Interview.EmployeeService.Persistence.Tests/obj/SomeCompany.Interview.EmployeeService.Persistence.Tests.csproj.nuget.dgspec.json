@@ -1,0 +1,375 @@
+{
+  "format": 1,
+  "restore": {
+    "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\Tests\\SomeCompany.Interview.EmployeeService.Persistence.Tests\\SomeCompany.Interview.EmployeeService.Persistence.Tests.csproj": {}
+  },
+  "projects": {
+    "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Application\\SomeCompany.Interview.EmployeeService.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Application\\SomeCompany.Interview.EmployeeService.Application.csproj",
+        "projectName": "SomeCompany.Interview.EmployeeService.Application",
+        "projectPath": "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Application\\SomeCompany.Interview.EmployeeService.Application.csproj",
+        "packagesPath": "C:\\Users\\terra\\.nuget\\packages\\",
+        "outputPath": "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\terra\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Domain\\SomeCompany.Interview.EmployeeService.Domain.csproj": {
+                "projectPath": "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Domain\\SomeCompany.Interview.EmployeeService.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[11.0.1, )"
+            },
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[11.0.0, )"
+            },
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[10.4.0, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[10.0.1, )"
+            },
+            "MediatR.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[10.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Domain\\SomeCompany.Interview.EmployeeService.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Domain\\SomeCompany.Interview.EmployeeService.Domain.csproj",
+        "projectName": "SomeCompany.Interview.EmployeeService.Domain",
+        "projectPath": "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Domain\\SomeCompany.Interview.EmployeeService.Domain.csproj",
+        "packagesPath": "C:\\Users\\terra\\.nuget\\packages\\",
+        "outputPath": "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\terra\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[10.4.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Persistence\\SomeCompany.Interview.EmployeeService.Persistence.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Persistence\\SomeCompany.Interview.EmployeeService.Persistence.csproj",
+        "projectName": "SomeCompany.Interview.EmployeeService.Persistence",
+        "projectPath": "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Persistence\\SomeCompany.Interview.EmployeeService.Persistence.csproj",
+        "packagesPath": "C:\\Users\\terra\\.nuget\\packages\\",
+        "outputPath": "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Persistence\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\terra\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Application\\SomeCompany.Interview.EmployeeService.Application.csproj": {
+                "projectPath": "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Application\\SomeCompany.Interview.EmployeeService.Application.csproj"
+              },
+              "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Domain\\SomeCompany.Interview.EmployeeService.Domain.csproj": {
+                "projectPath": "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Domain\\SomeCompany.Interview.EmployeeService.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\Tests\\SomeCompany.Interview.EmployeeService.Persistence.Tests\\SomeCompany.Interview.EmployeeService.Persistence.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\Tests\\SomeCompany.Interview.EmployeeService.Persistence.Tests\\SomeCompany.Interview.EmployeeService.Persistence.Tests.csproj",
+        "projectName": "SomeCompany.Interview.EmployeeService.Persistence.Tests",
+        "projectPath": "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\Tests\\SomeCompany.Interview.EmployeeService.Persistence.Tests\\SomeCompany.Interview.EmployeeService.Persistence.Tests.csproj",
+        "packagesPath": "C:\\Users\\terra\\.nuget\\packages\\",
+        "outputPath": "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\Tests\\SomeCompany.Interview.EmployeeService.Persistence.Tests\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\terra\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Persistence\\SomeCompany.Interview.EmployeeService.Persistence.csproj": {
+                "projectPath": "F:\\Projects\\If.HomeTask.EmployeeService.Api(mod)\\SomeCompany.Interview.EmployeeService.Persistence\\SomeCompany.Interview.EmployeeService.Persistence.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "FluentAssertions": {
+              "target": "Package",
+              "version": "[6.6.0, )"
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[16.11.0, )"
+            },
+            "coverlet.collector": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[3.1.0, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.4.1, )"
+            },
+            "xunit.runner.visualstudio": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.4.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

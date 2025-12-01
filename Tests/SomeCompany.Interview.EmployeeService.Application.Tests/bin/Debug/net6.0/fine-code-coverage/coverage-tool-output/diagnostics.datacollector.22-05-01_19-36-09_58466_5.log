@@ -1,0 +1,244 @@
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.652, 4333723524137, datacollector.dll, Version: 17.1.0-release-20220113-05
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.657, 4333723560928, datacollector.dll, DataCollectorMain.Run: Starting data collector run with args: --port,57267,--parentprocessid,39236,--diag,C:\Projects\HomeTasks\SomeCompany.Interview.EmployeeService.Api\Tests\SomeCompany.Interview.EmployeeService.Application.Tests\bin\Debug\net6.0\fine-code-coverage\coverage-tool-output\diagnostics.datacollector.22-05-01_19-36-09_58466_5.log,--tracelevel,4
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.657, 4333723562812, datacollector.dll, DataCollector: Monitoring parent process with id: '39236'
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.662, 4333723608058, datacollector.dll, Trying to connect to server on socket : 127.0.0.1:57267 
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.666, 4333723653873, datacollector.dll, SocketCommunicationManager : SetupClientAsync : Attempting to connect to the server.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:09.672, 4333723709010, datacollector.dll, Connected to the server successfully 
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:09.672, 4333723709480, datacollector.dll, Using the buffer size of 16384 bytes
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.711, 4333724099610, datacollector.dll, DataCollector: Start Request Processing.
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.713, 4333724119222, datacollector.dll, DataCollectionRequestHandler.ProcessRequests : Datacollector received message: (DataCollection.BeforeTestRunStart) -> {
+  "SettingsXml": "<RunSettings><RunConfiguration><ResultsDirectory>C:\\Projects\\HomeTasks\\SomeCompany.Interview.EmployeeService.Api\\Tests\\SomeCompany.Interview.EmployeeService.Application.Tests\\bin\\Debug\\net6.0\\fine-code-coverage\\coverage-tool-output</ResultsDirectory><TargetPlatform>X64</TargetPlatform><TargetFrameworkVersion>.NETCoreApp,Version=v6.0</TargetFrameworkVersion><DesignMode>False</DesignMode><CollectSourceInformation>False</CollectSourceInformation><TestAdaptersPaths>C:\\Program Files\\dotnet\\sdk\\6.0.202\\Extensions</TestAdaptersPaths></RunConfiguration><LoggerRunSettings><Loggers><Logger friendlyName=\"blame\" enabled=\"True\" /><Logger friendlyName=\"Console\" uri=\"logger://microsoft/TestPlatform/ConsoleLogger/v1\" assemblyQualifiedName=\"Microsoft.VisualStudio.TestPlatform.CommandLine.Internal.ConsoleLogger, vstest.console, Version=15.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a\" codeBase=\"C:\\Program Files\\dotnet\\sdk\\6.0.202\\vstest.console.dll\" enabled=\"True\" /></Loggers></LoggerRunSettings><DataCollectionRunSettings><DataCollectors><DataCollector friendlyName=\"blame\" enabled=\"True\"><Configuration><ResultsDirectory>C:\\Projects\\HomeTasks\\SomeCompany.Interview.EmployeeService.Api\\Tests\\SomeCompany.Interview.EmployeeService.Application.Tests\\bin\\Debug\\net6.0\\fine-code-coverage\\coverage-tool-output</ResultsDirectory></Configuration></DataCollector></DataCollectors></DataCollectionRunSettings></RunSettings>",
+  "Sources": [
+    "C:\\Projects\\HomeTasks\\SomeCompany.Interview.EmployeeService.Api\\Tests\\SomeCompany.Interview.EmployeeService.Application.Tests\\bin\\Debug\\net6.0\\fine-code-coverage\\build-output\\SomeCompany.Interview.EmployeeService.Application.Tests.dll"
+  ],
+  "IsTelemetryOptedIn": false
+}
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.735, 4333724337529, datacollector.dll, TestPluginCache: Update extensions started. Skip filter = False
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.735, 4333724341826, datacollector.dll, TestPluginCache: Using directories for assembly resolution 'C:\Program Files\dotnet\sdk\6.0.202\Extensions'.
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.735, 4333724342199, datacollector.dll, TestPluginCache: Updated the available extensions to 'C:\Program Files\dotnet\sdk\6.0.202\Extensions\Microsoft.TestPlatform.Extensions.BlameDataCollector.dll,C:\Program Files\dotnet\sdk\6.0.202\Extensions\Microsoft.TestPlatform.Extensions.EventLogCollector.dll'.
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.740, 4333724389202, datacollector.dll, TestPluginCache.DiscoverTestExtensions: finding test extensions in assemblies ends with: Collector.dll TPluginInfo: Microsoft.VisualStudio.TestPlatform.Common.DataCollector.DataCollectorConfig TExtension: Microsoft.VisualStudio.TestPlatform.ObjectModel.DataCollection.DataCollector
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.740, 4333724390383, datacollector.dll, TestPluginCache.GetExtensionPaths: Filtered extension paths: C:\Program Files\dotnet\sdk\6.0.202\Extensions\Microsoft.TestPlatform.Extensions.BlameDataCollector.dll
+C:\Program Files\dotnet\sdk\6.0.202\Extensions\Microsoft.TestPlatform.Extensions.EventLogCollector.dll
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.740, 4333724390641, datacollector.dll, TestPluginCache.GetExtensionPaths: Added default extension paths: 
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.740, 4333724390799, datacollector.dll, TestPluginCache.GetExtensionPaths: Added unfilterableExtensionPaths: 
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.740, 4333724394363, datacollector.dll, AssemblyResolver.ctor: Creating AssemblyResolver with searchDirectories C:\Program Files\dotnet\sdk\6.0.202\Extensions,C:\Program Files\dotnet\sdk\6.0.202
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.741, 4333724400999, datacollector.dll, TestPluginCache.DiscoverTestExtensions: Discovering the extensions using extension path.
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.741, 4333724401856, datacollector.dll, TestPluginCache.GetExtensionPaths: Filtered extension paths: C:\Program Files\dotnet\sdk\6.0.202\Extensions\Microsoft.TestPlatform.Extensions.BlameDataCollector.dll
+C:\Program Files\dotnet\sdk\6.0.202\Extensions\Microsoft.TestPlatform.Extensions.EventLogCollector.dll
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.741, 4333724402085, datacollector.dll, TestPluginCache.GetExtensionPaths: Added default extension paths: 
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.741, 4333724402240, datacollector.dll, TestPluginCache.GetExtensionPaths: Added unfilterableExtensionPaths: 
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.741, 4333724402493, datacollector.dll, TestPluginCache.DiscoverTestExtensions: Discovering the extensions using allExtensionPaths: C:\Program Files\dotnet\sdk\6.0.202\Extensions\Microsoft.TestPlatform.Extensions.BlameDataCollector.dll
+C:\Program Files\dotnet\sdk\6.0.202\Extensions\Microsoft.TestPlatform.Extensions.EventLogCollector.dll
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.741, 4333724403076, datacollector.dll, AssemblyResolver.AddSearchDirectories: Adding more searchDirectories C:\Program Files\dotnet\sdk\6.0.202\Extensions,C:\Program Files\dotnet\sdk\6.0.202
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.741, 4333724403366, datacollector.dll, AssemblyResolver.AddSearchDirectories: Adding more searchDirectories C:\Program Files\dotnet\sdk\6.0.202\Extensions,C:\Program Files\dotnet\sdk\6.0.202
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.741, 4333724405517, datacollector.dll, AssemblyResolver.OnResolve: Microsoft.TestPlatform.Extensions.BlameDataCollector: Resolving assembly.
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.741, 4333724405950, datacollector.dll, AssemblyResolver.OnResolve: Microsoft.TestPlatform.Extensions.BlameDataCollector: Searching in: 'C:\Program Files\dotnet\sdk\6.0.202\Extensions'.
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.742, 4333724410284, datacollector.dll, AssemblyResolver.OnResolve: Microsoft.TestPlatform.Extensions.BlameDataCollector: Loading assembly 'C:\Program Files\dotnet\sdk\6.0.202\Extensions\Microsoft.TestPlatform.Extensions.BlameDataCollector.dll'.
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.742, 4333724413390, datacollector.dll, AssemblyResolver.OnResolve: Resolved assembly: Microsoft.TestPlatform.Extensions.BlameDataCollector, from path: C:\Program Files\dotnet\sdk\6.0.202\Extensions\Microsoft.TestPlatform.Extensions.BlameDataCollector.dll
+TpTrace Error: 0 : 3792, 1, 2022/05/01, 19:36:09.745, 4333724443751, datacollector.dll, The type "Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector" defined in "Microsoft.TestPlatform.Extensions.BlameDataCollector.dll" does not have ExtensionUri attribute.
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.746, 4333724450326, datacollector.dll, AssemblyResolver.OnResolve: Microsoft.TestPlatform.Extensions.EventLogCollector: Resolving assembly.
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.746, 4333724450684, datacollector.dll, AssemblyResolver.OnResolve: Microsoft.TestPlatform.Extensions.EventLogCollector: Searching in: 'C:\Program Files\dotnet\sdk\6.0.202\Extensions'.
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.746, 4333724453508, datacollector.dll, AssemblyResolver.OnResolve: Microsoft.TestPlatform.Extensions.EventLogCollector: Loading assembly 'C:\Program Files\dotnet\sdk\6.0.202\Extensions\Microsoft.TestPlatform.Extensions.EventLogCollector.dll'.
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.746, 4333724456362, datacollector.dll, AssemblyResolver.OnResolve: Resolved assembly: Microsoft.TestPlatform.Extensions.EventLogCollector, from path: C:\Program Files\dotnet\sdk\6.0.202\Extensions\Microsoft.TestPlatform.Extensions.EventLogCollector.dll
+TpTrace Error: 0 : 3792, 1, 2022/05/01, 19:36:09.747, 4333724464089, datacollector.dll, The type "Microsoft.TestPlatform.Extensions.EventLogCollector.EventLogDataCollector" defined in "Microsoft.TestPlatform.Extensions.EventLogCollector.dll" does not have ExtensionUri attribute.
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.747, 4333724465914, datacollector.dll, TestPluginCache: Discovered the extensions using extension path 'C:\Program Files\dotnet\sdk\6.0.202\Extensions\Microsoft.TestPlatform.Extensions.BlameDataCollector.dll,C:\Program Files\dotnet\sdk\6.0.202\Extensions\Microsoft.TestPlatform.Extensions.EventLogCollector.dll'.
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.747, 4333724466236, datacollector.dll, TestPluginCache: Discoverers are ''.
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.747, 4333724466399, datacollector.dll, TestPluginCache: Executors are ''.
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.747, 4333724466544, datacollector.dll, TestPluginCache: Executors2 are ''.
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.747, 4333724466685, datacollector.dll, TestPluginCache: Setting providers are ''.
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:09.747, 4333724466825, datacollector.dll, TestPluginCache: Loggers are ''.
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.748, 4333724473388, datacollector.dll, TestPluginManager.CreateTestExtension: Attempting to load test extension: Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector
+TpTrace Error: 0 : 3792, 1, 2022/05/01, 19:36:09.748, 4333724474946, datacollector.dll, The type "Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector" defined in "Microsoft.TestPlatform.Extensions.BlameDataCollector.dll" does not have ExtensionUri attribute.
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.751, 4333724504128, datacollector.dll, Listening on Endpoint : 127.0.0.1:57269
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.756, 4333724552786, datacollector.dll, DataCollectionRequestHandler.ProcessRequests : DataCollection started.
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:09.770, 4333724692231, datacollector.dll, DataCollectionRequestHandler.ProcessRequests : Datacollector received message: (DataCollection.TestHostLaunched) -> {
+  "ProcessId": 24300
+}
+TpTrace Information: 0 : 3792, 5, 2022/05/01, 19:36:09.872, 4333725709621, datacollector.dll, Using the buffer size of 16384 bytes
+TpTrace Information: 0 : 3792, 5, 2022/05/01, 19:36:09.872, 4333725710174, datacollector.dll, Accepted Client request and set the flag
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.479, 4333731786316, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.486, 4333731851890, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.486, 4333731855711, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Handles request for adding employee - 9b4836e8-4791-1102-0102-16695f1bd77b' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.487, 4333731860778, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.487, 4333731863805, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.487, 4333731864597, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation error: empty salary - 08321776-1416-10fd-caae-ca436be2d142' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.488, 4333731868794, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.488, 4333731870493, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.488, 4333731871129, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'SomeCompany.Interview.EmployeeService.Application.Tests.UseCases.GetEmployees.GetEmployeesHandlerTests.Handles - 823f389d-3ca2-23cb-5c61-2bb46de12aa4' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.488, 4333731875557, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.489, 4333731877430, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.489, 4333731878141, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validates successfully - 5e250c35-db3a-9965-1db5-3eace2898aa8' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.489, 4333731881850, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.489, 4333731883959, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.489, 4333731884702, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validates without errors - 34da4905-962e-7c2f-5c8f-ab546df42e5c' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.490, 4333731887455, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.490, 4333731889103, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.490, 4333731889696, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Reports hours successfully - 5e8acc79-6ea8-c930-688f-e86ea538092c' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.490, 4333731892645, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.490, 4333731894242, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.490, 4333731894817, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'SomeCompany.Interview.EmployeeService.Application.Tests.Data.Strategies.ReturnEmployeeStrategyTests.Executes - cb515a92-1d82-3db7-4876-afc781d63b3f' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.491, 4333731898321, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.491, 4333731901070, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.491, 4333731901901, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'SomeCompany.Interview.EmployeeService.Application.Tests.Data.Strategies.AddNewEmployeeStrategyTests.Executes - d58d17ac-1303-f16e-d543-97512bc16452' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.491, 4333731904851, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.492, 4333731907548, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.492, 4333731908343, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validates successfully - 33f007b9-c8e1-bedb-fc12-e6e9c06f4330' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.505, 4333732039695, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.505, 4333732042502, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.505, 4333732043650, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'SomeCompany.Interview.EmployeeService.Application.Tests.Core.MediatR.Extensions.CQRSMediatRExtensionsTests.SendsQuery - 10be162e-0277-23be-7805-11d20dd1cb7b' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.506, 4333732047362, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.506, 4333732049260, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.506, 4333732050072, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Handles with error: end date less than start - 7a913c00-0b42-11c2-829f-1ccc60029b8f' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.506, 4333732053464, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.506, 4333732055400, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.506, 4333732056163, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'SomeCompany.Interview.EmployeeService.Application.Tests.UseCases.GetMonthlyReport.GetMonthlyReportHandlerTests.Handles - 867c9375-4a91-83e4-de54-89cccd2b2242' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.510, 4333732091824, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.512, 4333732112188, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.514, 4333732127865, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validates successfully - 33f007b9-c8e1-bedb-fc12-e6e9c06f4330' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.519, 4333732178438, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.519, 4333732180641, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.519, 4333732181600, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validates successfully - 5e250c35-db3a-9965-1db5-3eace2898aa8' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.520, 4333732191056, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.520, 4333732192805, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.520, 4333732193497, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation error with empty ID - 25529cc4-2aa8-5601-c3d2-45ba76091c52' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.520, 4333732196695, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.521, 4333732198594, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.521, 4333732199352, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation error: empty ID - 819c894d-2f7c-59a1-26c0-f64e2ec26a81' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.521, 4333732202815, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.521, 4333732204542, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.521, 4333732205293, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation error: empty ID - 819c894d-2f7c-59a1-26c0-f64e2ec26a81' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.522, 4333732208859, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.522, 4333732210680, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.522, 4333732211396, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation error: empty salary - 08321776-1416-10fd-caae-ca436be2d142' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.522, 4333732215115, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.522, 4333732216672, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.523, 4333732217244, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation error: passed date - 15ff3ab8-6563-a82f-0dad-642c45fedcd0' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.523, 4333732220342, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.523, 4333732221986, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.523, 4333732222584, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation success - 55732f18-42bf-c01b-1a39-72d02b83c012' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.523, 4333732225741, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.524, 4333732227285, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.524, 4333732227893, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation error with empty ID - 25529cc4-2aa8-5601-c3d2-45ba76091c52' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.530, 4333732295219, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.531, 4333732297388, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.531, 4333732298122, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation error with passed contract date - 5061a1d2-f836-670b-d5ca-f5a65cc9f31d' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.531, 4333732302519, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.531, 4333732304705, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.531, 4333732305557, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation success - 55732f18-42bf-c01b-1a39-72d02b83c012' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.532, 4333732309367, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.532, 4333732311099, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.532, 4333732311761, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation error: empty name - c50d6772-8ec7-7bc4-609d-64bbbbaad22f' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.532, 4333732314640, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.532, 4333732316374, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.533, 4333732317021, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation error: passed date - 15ff3ab8-6563-a82f-0dad-642c45fedcd0' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.533, 4333732320538, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.533, 4333732322125, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.533, 4333732322729, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation error: passed date - 18451f08-bac4-1d47-7189-0604216214d7' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.533, 4333732325574, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.534, 4333732327106, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.534, 4333732327745, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation error with passed contract date - 5061a1d2-f836-670b-d5ca-f5a65cc9f31d' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.534, 4333732331278, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.534, 4333732332839, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.534, 4333732333478, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation error: empty name - c50d6772-8ec7-7bc4-609d-64bbbbaad22f' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.534, 4333732336712, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.535, 4333732338265, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.535, 4333732338835, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation error: past date - bb5a2bca-3a45-a025-c69c-eab73b55874b' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.535, 4333732342104, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.535, 4333732344051, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.535, 4333732344889, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation error: passed date - 18451f08-bac4-1d47-7189-0604216214d7' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.536, 4333732348059, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.536, 4333732349598, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.536, 4333732350627, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validation error: past date - bb5a2bca-3a45-a025-c69c-eab73b55874b' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.536, 4333732354924, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.536, 4333732356670, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.537, 4333732357381, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'SomeCompany.Interview.EmployeeService.Application.Tests.UseCases.GetEmployees.GetEmployeesHandlerTests.Handles - 823f389d-3ca2-23cb-5c61-2bb46de12aa4' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.537, 4333732363234, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.537, 4333732365580, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.537, 4333732366425, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'SomeCompany.Interview.EmployeeService.Application.Tests.UseCases.GetMonthlyReport.GetMonthlyReportHandlerTests.Handles - 867c9375-4a91-83e4-de54-89cccd2b2242' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.542, 4333732408834, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.542, 4333732410733, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.542, 4333732411452, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validates without errors - 34da4905-962e-7c2f-5c8f-ab546df42e5c' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.543, 4333732420439, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.543, 4333732422058, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.543, 4333732422677, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validates with errors - 43f9a269-ccff-48ba-4ecb-4ebda727b301' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.547, 4333732463514, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.547, 4333732465417, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.547, 4333732466175, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Validates with errors - 43f9a269-ccff-48ba-4ecb-4ebda727b301' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.548, 4333732470677, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.548, 4333732472761, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.548, 4333732473523, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'SomeCompany.Interview.EmployeeService.Application.Tests.Core.MediatR.Extensions.CQRSMediatRExtensionsTests.SendsQuery - 10be162e-0277-23be-7805-11d20dd1cb7b' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.549, 4333732477798, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.549, 4333732479379, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.549, 4333732480030, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'SomeCompany.Interview.EmployeeService.Application.Tests.Core.MediatR.Extensions.CQRSMediatRExtensionsTests.SendsQueryWithCancellationToken - ee63b22b-f3ec-27d6-f04f-6879707eb432' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.549, 4333732482975, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.549, 4333732484579, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.549, 4333732485291, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'SomeCompany.Interview.EmployeeService.Application.Tests.Core.MediatR.Extensions.CQRSMediatRExtensionsTests.SendsQueryWithCancellationToken - ee63b22b-f3ec-27d6-f04f-6879707eb432' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.550, 4333732490356, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.550, 4333732492057, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.550, 4333732492675, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'SomeCompany.Interview.EmployeeService.Application.Tests.Core.MediatR.Extensions.CQRSMediatRExtensionsTests.SendsCommand - ab3762e0-a155-7059-49f3-e7ace6d581f4' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.551, 4333732499167, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.551, 4333732501717, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.551, 4333732502778, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'SomeCompany.Interview.EmployeeService.Application.Tests.Data.Strategies.AddNewEmployeeStrategyTests.Executes - d58d17ac-1303-f16e-d543-97512bc16452' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.552, 4333732507193, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.552, 4333732508829, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.552, 4333732509474, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'SomeCompany.Interview.EmployeeService.Application.Tests.Core.MediatR.Extensions.CQRSMediatRExtensionsTests.SendsCommand - ab3762e0-a155-7059-49f3-e7ace6d581f4' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.552, 4333732513077, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.552, 4333732514841, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.552, 4333732515537, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'SomeCompany.Interview.EmployeeService.Application.Tests.Data.Strategies.ReturnEmployeeStrategyTests.Executes - cb515a92-1d82-3db7-4876-afc781d63b3f' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.553, 4333732519599, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.553, 4333732521407, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.553, 4333732522116, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Reports hours successfully - 5e8acc79-6ea8-c930-688f-e86ea538092c' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.553, 4333732525866, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.554, 4333732527417, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.554, 4333732528032, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Reports hours error: employee doesn't exist - 1eda2e28-689a-da28-905d-91ca8f535da8' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.554, 4333732530955, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.554, 4333732532496, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.554, 4333732533168, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Handles with error: end date less than start - 7a913c00-0b42-11c2-829f-1ccc60029b8f' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.555, 4333732542206, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.555, 4333732544064, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.555, 4333732544705, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Handles successfully - e7093dbc-7524-77ba-b64d-7be3e30d6412' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.556, 4333732548443, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.556, 4333732551277, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.556, 4333732552202, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Reports hours error: employee doesn't exist - 1eda2e28-689a-da28-905d-91ca8f535da8' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.556, 4333732556920, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.557, 4333732558696, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.557, 4333732559460, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Handles request for adding employee - 9b4836e8-4791-1102-0102-16695f1bd77b' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.561, 4333732601032, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.561, 4333732602708, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.561, 4333732603297, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Handles request for returning employee - cbfbcdd5-8ba5-38fc-34d3-d705d388be61' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.561, 4333732606740, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.562, 4333732608267, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.562, 4333732608926, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Handles successfully - e7093dbc-7524-77ba-b64d-7be3e30d6412' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.562, 4333732612554, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.562, 4333732614130, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.562, 4333732614733, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Handles with error: contract doesn't exist - 7b5694e7-0806-066d-a280-f855f913d69d' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.564, 4333732629646, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.564, 4333732631882, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.564, 4333732632692, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Handles request for returning employee - cbfbcdd5-8ba5-38fc-34d3-d705d388be61' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.566, 4333732648932, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.566, 4333732650837, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.566, 4333732651593, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Handles with error: contract doesn't exist - 7b5694e7-0806-066d-a280-f855f913d69d' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.566, 4333732654963, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.566, 4333732656524, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.567, 4333732657091, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Handles with error: Contract closed - 49056236-6b82-fdc3-a946-ea28c295d229' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.570, 4333732692471, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.570, 4333732695092, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.570, 4333732695971, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Handles with error: Contract closed - 49056236-6b82-fdc3-a946-ea28c295d229' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.571, 4333732699608, datacollector.dll, DataCollectionTestCaseEventHandler: Test case starting.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.571, 4333732701378, datacollector.dll, Blame Collector : Test Case Start
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.571, 4333732702039, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Handles with error: Employee doesn't exist - c6f36d48-572f-2617-88ab-29024dcd2ab2' started.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.573, 4333732721045, datacollector.dll, DataCollectionTestCaseEventHandler : Test case completing.
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.573, 4333732722780, datacollector.dll, Blame Collector : Test Case End
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.573, 4333732723412, datacollector.dll, DataCollectionTestCaseEventHandler: Test case 'Handles with error: Employee doesn't exist - c6f36d48-572f-2617-88ab-29024dcd2ab2' completed
+TpTrace Information: 0 : 3792, 8, 2022/05/01, 19:36:10.578, 4333732771254, datacollector.dll, DataCollectionTestCaseEventHandler: Test session ended
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:10.607, 4333733065390, datacollector.dll, DataCollectionRequestHandler.ProcessRequests : Datacollector received message: (DataCollection.AfterTestRunEnd) -> false
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:10.608, 4333733069201, datacollector.dll, Blame Collector : Session End
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:10.608, 4333733069586, datacollector.dll, BlameCollector.CollectDumpAndAbortTesthost: Custom path to dump directory was provided via VSTEST_DUMP_PATH. Skipping attachment upload, the caller is responsible for collecting and uploading the dumps themselves.
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:10.608, 4333733070384, datacollector.dll, DataCollectionManager.CleanupPlugins: CleanupPlugins called
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:10.608, 4333733070644, datacollector.dll, DataCollectionManager.CleanupPlugins: Cleaning up 1 plugins
+TpTrace Verbose: 0 : 3792, 1, 2022/05/01, 19:36:10.608, 4333733071964, datacollector.dll, dataCollectorInfo.DisposeDataCollector: calling Dispose() on Microsoft.TestPlatform.Extensions.BlameDataCollector.BlameCollector
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:10.608, 4333733072448, datacollector.dll, DataCollectionManager.CleanupPlugins: CleanupPlugins finished
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:10.610, 4333733088962, datacollector.dll, DataCollectionRequestHandler.ProcessRequests : Session End message received from server. Closing the connection.
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:10.610, 4333733090139, datacollector.dll, Closing the connection !
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:10.610, 4333733090418, datacollector.dll, DataCollectionRequestHandler.ProcessRequests : DataCollection completed
+TpTrace Information: 0 : 3792, 1, 2022/05/01, 19:36:10.610, 4333733090585, datacollector.dll, Program.Main: exiting datacollector process.
